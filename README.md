@@ -1,6 +1,5 @@
-# PagerDB
+# Disk-Backed B-Tree
 
-[![CI](https://github.com/Anashwara16/kvstore_engine/actions/workflows/ci.yml/badge.svg)](https://github.com/Anashwara16/kvstore_engine/actions/workflows/ci.yml)
 
 A file-backed, crash-safe key-value storage engine in modern C++ (C++23),
 built from the disk up: a slotted-page store, an on-disk B+ tree with latch
