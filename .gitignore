@@ -1,0 +1,26 @@
+# Build files
+build/
+*.o
+*.out
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# VSCode
+.vscode/
+
+# C++
+*.exe
+*.class
+# clangd index cache
+.cache/
+
+# In-source CMake artifacts (legacy)
+CMakeFiles/
+
+# Local design decisions and implementation plans
+docs/DESIGN_DECISIONS.md
+docs/superpowers/plans/
